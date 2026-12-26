@@ -867,7 +867,6 @@
             <button class="filter-btn active" data-filter="all" data-i18n="filterAll">All</button>
             <button class="filter-btn" data-filter="building" data-i18n="filterBuilding">Building</button>
             <button class="filter-btn" data-filter="collab" data-i18n="filterCollab">Collaborating</button>
-            <button class="filter-btn" data-filter="fav" data-i18n="filterFav">Following</button>
           </div>
         </div>
         <div class="work-grid" id="workGrid"></div>
@@ -1087,6 +1086,21 @@
       ],
       projects: [
         {
+          repo: "HoangHaoHanx/sunbird-wallpaper",
+          name: "sunbird-wallpaper",
+          owner: "HoangHaoHanx",
+          kind: "building",
+          stars: 0,
+          updated: "2026-12-26",
+          desc: {
+            en: "Sunbird Mobile Wallpaper Plugin (v3.1), Neon Frosted Glass Themes (v6.0), and Web Wallpaper Studio for Sunbird (Discord Android mod). Upload any image, preview live, and export .js & .theme.css in one click.",
+            vi: "Bộ Plugin gắn hình nền (v3.1), Theme Kính mờ Viền sáng Neon Glass (v6.0) và Web Studio tự tạo hình nền cho Sunbird (Discord Android). Tải ảnh lên, xem trước trực tiếp và xuất file .js & .theme.css trong 1 chạm."
+          },
+          tags: ["JavaScript", "CSS", "Sunbird", "Web Studio"],
+          url: "https://github.com/HoangHaoHanx/sunbird-wallpaper",
+          demo: "https://hoanghaohanx.github.io/sunbird-wallpaper/"
+        },
+        {
           repo: "HoangHaoHanx/Install_minecraft_server",
           name: "Install_minecraft_server",
           owner: "HoangHaoHanx",
@@ -1141,34 +1155,6 @@
           },
           tags: ["Rust", "Node.js", "Termux"],
           url: "https://github.com/HoangHaoHanx"
-        },
-        {
-          repo: "starling-client/starling",
-          name: "Starling",
-          owner: "starling-client",
-          kind: "fav",
-          stars: 0,
-          updated: "",
-          desc: {
-            en: "An open-source client project I like and follow closely.",
-            vi: "Dự án mã nguồn mở mình yêu thích và thường xuyên theo dõi."
-          },
-          tags: ["Open-Source", "Client"],
-          url: "https://github.com/starling-client/starling"
-        },
-        {
-          repo: "realidkroo/Mochy-Music",
-          name: "Mochy-Music",
-          owner: "realidkroo",
-          kind: "fav",
-          stars: 0,
-          updated: "",
-          desc: {
-            en: "A music project I enjoy using and keeping an eye on.",
-            vi: "Dự án nghe nhạc mã nguồn mở mình thường dùng và theo dõi."
-          },
-          tags: ["Music", "Open-Source"],
-          url: "https://github.com/realidkroo/Mochy-Music"
         }
       ],
       anime: [
@@ -1202,7 +1188,7 @@
         ctaAbout: "About Me",
         ctaCli: "$_ Open Web CLI",
         workPageTitle: "Work & Open-Source",
-        workPageSub: "Repositories I actively build, collaborate on, and follow on GitHub.",
+        workPageSub: "Personal projects I build and open-source repositories I collaborate on.",
         aboutPageTitle: "About Hoang (HoangHaoHanx)",
         aboutPageSub: "Full biography, education, teaching & freelance IT career, operating systems, and daily tech stack.",
         contactPageTitle: "Contact & Bio Links",
@@ -1232,12 +1218,12 @@
           ["Current Roles", "Teacher at Lien Ha High School · Lecturer · Freelance IT"],
           ["Experience", "5 years teaching at Lien Ha High School"],
           ["Education", "Pedagogical University & IT Degree in France (With Distinction)"],
-          ["Active Projects", "2 personal projects · Supporting 2 friends' projects"]
+          ["Active Projects", "3 personal projects · Supporting 2 friends' projects"]
         ],
         bioParagraphs: [
           "I am Hoang (known online as HoangHaoHanx and @ryuhiyami), 30 years old. I graduated from Pedagogical University and earned my Information Technology degree in France with Distinction. I have 5 years of teaching experience at Lien Ha High School, where I continue to teach today alongside working as a lecturer and an independent freelance IT developer.",
           "On the engineering side, Rust is my primary language, closely followed by C++ and C#. I focus on building fast, low-footprint CLI/TUI utilities, automation scripts, and cross-platform server tooling that run smoothly across Arch Linux, Windows, macOS, Docker, and Android (Termux).",
-          "Currently, I am independently building 2 personal projects (Install_minecraft_server and Termux & Portable Web Tools) while actively supporting 2 collaborative projects with my friends (AnimeVietSub_TUI and wiki_CPK). Outside of teaching and coding, I enjoy watching anime and tinkering with Linux setups."
+          "Currently, I am independently building 3 personal projects (sunbird-wallpaper, Install_minecraft_server, and Termux & Portable Web Tools) while actively supporting 2 collaborative projects with my friends (AnimeVietSub_TUI and wiki_CPK). Outside of teaching and coding, I enjoy watching anime and tinkering with Linux setups."
         ],
         langTitle: "Languages I use the most",
         buildTitle: "How I build",
@@ -1304,7 +1290,7 @@
         ctaAbout: "Giới thiệu",
         ctaCli: "$_ Mở Web CLI",
         workPageTitle: "Dự án & Mã nguồn mở",
-        workPageSub: "Các dự án đang trực tiếp xây dựng, hợp tác phát triển và theo dõi trên GitHub.",
+        workPageSub: "Các dự án cá nhân đang trực tiếp xây dựng và dự án hợp tác phát triển cùng bạn bè.",
         aboutPageTitle: "Giới thiệu về Hoàng (HoangHaoHanx)",
         aboutPageSub: "Hồ sơ cá nhân, học vấn, kinh nghiệm giảng dạy & IT tự do, hệ điều hành đang sử dụng và công nghệ hằng ngày.",
         contactPageTitle: "Liên hệ & Bio Links",
@@ -1334,12 +1320,12 @@
           ["Công việc hiện tại", "Giáo viên THPT Liên Hà · Giảng viên · Lập trình viên / IT tự do"],
           ["Kinh nghiệm", "5 năm giảng dạy tại Trường THPT Liên Hà"],
           ["Học vấn", "Tốt nghiệp Đại học Sư phạm & Ngành CNTT tại Pháp (Bằng Xuất sắc)"],
-          ["Dự án hiện tại", "2 dự án cá nhân · Hỗ trợ 2 dự án của 2 người bạn"]
+          ["Dự án hiện tại", "3 dự án cá nhân · Hỗ trợ 2 dự án của 2 người bạn"]
         ],
         bioParagraphs: [
           "Tôi là Hoàng (username HoangHaoHanx / @ryuhiyami), năm nay 30 tuổi. Tôi tốt nghiệp Trường Đại học Sư phạm và hoàn thành ngành Công nghệ Thông tin tại Pháp với bằng loại Xuất sắc. Tôi có 5 năm kinh nghiệm giảng dạy tại Trường cấp 3 Liên Hà và hiện vẫn đang công tác tại trường, đồng thời đảm nhiệm vai trò giảng viên và làm lập trình viên / IT tự do.",
           "Về kỹ thuật, ngôn ngữ chủ lực của tôi là Rust, theo sát là C++ và C#. Tôi tập trung vào các công cụ dòng lệnh (CLI/TUI) tốc độ cao, mức tiêu thụ RAM thấp và script tự động hóa đa nền tảng — chạy mượt từ máy tính Arch Linux, Windows, macOS, Docker cho tới điện thoại Android qua Termux.",
-          "Hiện tại, tôi đang tự tay phát triển 2 dự án cá nhân (Install_minecraft_server và bộ công cụ Termux & Portable Web Tools) đồng thời hỗ trợ 2 dự án của 2 người bạn (AnimeVietSub_TUI và wiki_CPK). Ngoài giờ giảng dạy và lập trình, tôi chia sẻ nội dung trên YouTube (@ryuhiyami) và rất thích xem anime."
+          "Hiện tại, tôi đang tự tay phát triển 3 dự án cá nhân (sunbird-wallpaper, Install_minecraft_server và bộ công cụ Termux & Portable Web Tools) đồng thời hỗ trợ 2 dự án của 2 người bạn (AnimeVietSub_TUI và wiki_CPK). Ngoài giờ giảng dạy và lập trình, tôi chia sẻ nội dung trên YouTube (@ryuhiyami) và rất thích xem anime."
         ],
         langTitle: "Ngôn ngữ dùng nhiều nhất",
         buildTitle: "Nguyên tắc làm sản phẩm",
@@ -1405,7 +1391,7 @@
     // 3. LIVE GITHUB API SYNC (15-min localStorage cache, non-blocking)
     // =========================================================================
     async function syncGitHubRepos(force = false) {
-      const CACHE_KEY = "hhh_gh_sync_v2";
+      const CACHE_KEY = "hhh_gh_sync_v3";
       const TTL = 15 * 60 * 1000;
       const statusEl = document.getElementById("ghSyncStatus");
       const statsEl = document.getElementById("ghProfileStats");
@@ -1532,25 +1518,26 @@
       grid.innerHTML = list.map(p => {
         const badgeText = p.kind === "building"
           ? (p.stars ? `${t.badgeBuilding} · *${p.stars}` : t.badgeBuilding)
-          : p.kind === "collab"
-            ? `${t.badgeCollab} · *${p.stars}`
-            : (p.stars ? `${t.badgeFav} · *${p.stars}` : t.badgeFav);
+          : (p.stars ? `${t.badgeCollab} · *${p.stars}` : t.badgeCollab);
 
         const metaLine = p.updated ? `<div class="card-meta-line">// ${t.updatedLabel}: ${p.updated}</div>` : "";
+        const demoLink = p.demo
+          ? `<a class="card-action" href="${p.demo}" target="_blank" rel="noopener noreferrer">Live -&gt;</a>`
+          : "";
 
         return `
           <article class="card">
             <div>
               <div class="card-top">
                 <span class="card-title">${p.owner}/${p.name}</span>
-                <span class="badge ${p.kind === "fav" ? "muted" : ""}">${badgeText}</span>
+                <span class="badge">${badgeText}</span>
               </div>
               <p class="card-desc">${p.desc[currentLang]}</p>
               ${metaLine}
             </div>
             <div class="card-foot">
               <div class="tags">${p.tags.map(tag => `<span class="tag">${tag}</span>`).join("")}</div>
-              <a class="card-action" href="${p.url}" target="_blank" rel="noopener noreferrer">${t.repoBtn}</a>
+              <div style="display:flex;gap:6px;flex-wrap:wrap">${demoLink}<a class="card-action" href="${p.url}" target="_blank" rel="noopener noreferrer">${t.repoBtn}</a></div>
             </div>
           </article>
         `;
@@ -1857,7 +1844,7 @@
    /   ,,   \\       Edu:      ${currentLang === "vi" ? "ĐH Sư phạm & CNTT tại Pháp (Xuất sắc)" : "Pedagogical Univ & IT in France (Distinction)"}
   /   |  |  -\\      OS:       Arch Linux · Termux · Win · macOS · iOS
  /_-''    ''-_\\     Main:     Rust (60%) · C++ &amp; C# (30%)
-                    Own (2):  Install_minecraft_server · Termux Tools
+                    Own (3):  sunbird-wallpaper · Install_minecraft_server · Termux Tools
                     Help (2): AnimeVietSub_TUI · wiki_CPK
                     Gmail:    ${CONFIG.gmail}</pre>`,
 
