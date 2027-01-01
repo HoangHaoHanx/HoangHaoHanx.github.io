@@ -1086,6 +1086,20 @@
       ],
       projects: [
         {
+          repo: "HoangHaoHanx/ani-rs",
+          name: "ani-rs",
+          owner: "HoangHaoHanx",
+          kind: "building",
+          stars: 0,
+          updated: "2027-01-01",
+          desc: {
+            en: "Cross-platform Rust anime streamer built on a single ani-core engine: Ratatui Terminal UI (PC & Termux), Android & Desktop app (Tauri v2 + React 19 + hls.js), pure rustls TLS, bundled SQLite, DoH DNS bypass, 4-layer domain resolver, and zero-copy local Axum HLS proxy.",
+            vi: "Hệ sinh thái xem anime mã nguồn mở đa nền tảng chạy trên duy nhất một lõi Rust (ani-core): giao diện Terminal Ratatui (PC & Termux), ứng dụng Android & Desktop (Tauri v2 + React 19 + hls.js), pure rustls TLS, SQLite tích hợp, DNS-over-HTTPS, tự dò tên miền 4 lớp và local HLS proxy zero-copy bằng Axum."
+          },
+          tags: ["Rust", "Tauri v2", "Ratatui", "Android"],
+          url: "https://github.com/HoangHaoHanx/ani-rs"
+        },
+        {
           repo: "HoangHaoHanx/nghiensmp-plugins",
           name: "nghiensmp-plugins",
           owner: "HoangHaoHanx",
@@ -1247,12 +1261,12 @@
           ["Current Roles", "Teacher at Lien Ha High School · Lecturer · Freelance IT"],
           ["Experience", "5 years teaching at Lien Ha High School"],
           ["Education", "Pedagogical University & IT Degree in France (With Distinction)"],
-          ["Active Projects", "5 personal projects · Supporting 2 friends' projects"]
+          ["Active Projects", "6 personal projects · Supporting 2 friends' projects"]
         ],
         bioParagraphs: [
           "I am Hoang (known online as HoangHaoHanx and @ryuhiyami), 30 years old. I graduated from Pedagogical University and earned my Information Technology degree in France with Distinction. I have 5 years of teaching experience at Lien Ha High School, where I continue to teach today alongside working as a lecturer and an independent freelance IT developer.",
           "On the engineering side, Rust is my primary language, closely followed by C++ and C#. I focus on building fast, low-footprint CLI/TUI utilities, automation scripts, and cross-platform server tooling that run smoothly across Arch Linux, Windows, macOS, Docker, and Android (Termux).",
-          "Currently, I am independently building 5 personal projects (nghiensmp-plugins, minecraft-smp-guide-vn, sunbird-wallpaper, Install_minecraft_server, and Termux & Portable Web Tools) while actively supporting 2 collaborative projects with my friends (AnimeVietSub_TUI and wiki_CPK). Outside of teaching and coding, I enjoy watching anime and tinkering with Linux setups."
+          "Currently, I am independently building 6 personal projects (ani-rs, nghiensmp-plugins, minecraft-smp-guide-vn, sunbird-wallpaper, Install_minecraft_server, and Termux & Portable Web Tools) while actively supporting 2 collaborative projects with my friends (AnimeVietSub_TUI and wiki_CPK). Outside of teaching and coding, I enjoy watching anime and tinkering with Linux setups."
         ],
         langTitle: "Languages I use the most",
         buildTitle: "How I build",
@@ -1349,12 +1363,12 @@
           ["Công việc hiện tại", "Giáo viên THPT Liên Hà · Giảng viên · Lập trình viên / IT tự do"],
           ["Kinh nghiệm", "5 năm giảng dạy tại Trường THPT Liên Hà"],
           ["Học vấn", "Tốt nghiệp Đại học Sư phạm & Ngành CNTT tại Pháp (Bằng Xuất sắc)"],
-          ["Dự án hiện tại", "5 dự án cá nhân · Hỗ trợ 2 dự án của 2 người bạn"]
+          ["Dự án hiện tại", "6 dự án cá nhân · Hỗ trợ 2 dự án của 2 người bạn"]
         ],
         bioParagraphs: [
           "Tôi là Hoàng (username HoangHaoHanx / @ryuhiyami), năm nay 30 tuổi. Tôi tốt nghiệp Trường Đại học Sư phạm và hoàn thành ngành Công nghệ Thông tin tại Pháp với bằng loại Xuất sắc. Tôi có 5 năm kinh nghiệm giảng dạy tại Trường cấp 3 Liên Hà và hiện vẫn đang công tác tại trường, đồng thời đảm nhiệm vai trò giảng viên và làm lập trình viên / IT tự do.",
           "Về kỹ thuật, ngôn ngữ chủ lực của tôi là Rust, theo sát là C++ và C#. Tôi tập trung vào các công cụ dòng lệnh (CLI/TUI) tốc độ cao, mức tiêu thụ RAM thấp và script tự động hóa đa nền tảng — chạy mượt từ máy tính Arch Linux, Windows, macOS, Docker cho tới điện thoại Android qua Termux.",
-          "Hiện tại, tôi đang tự tay phát triển 5 dự án cá nhân (nghiensmp-plugins, minecraft-smp-guide-vn, sunbird-wallpaper, Install_minecraft_server và bộ công cụ Termux & Portable Web Tools) đồng thời hỗ trợ 2 dự án của 2 người bạn (AnimeVietSub_TUI và wiki_CPK). Ngoài giờ giảng dạy và lập trình, tôi chia sẻ nội dung trên YouTube (@ryuhiyami) và rất thích xem anime."
+          "Hiện tại, tôi đang tự tay phát triển 6 dự án cá nhân (ani-rs, nghiensmp-plugins, minecraft-smp-guide-vn, sunbird-wallpaper, Install_minecraft_server và bộ công cụ Termux & Portable Web Tools) đồng thời hỗ trợ 2 dự án của 2 người bạn (AnimeVietSub_TUI và wiki_CPK). Ngoài giờ giảng dạy và lập trình, tôi chia sẻ nội dung trên YouTube (@ryuhiyami) và rất thích xem anime."
         ],
         langTitle: "Ngôn ngữ dùng nhiều nhất",
         buildTitle: "Nguyên tắc làm sản phẩm",
@@ -1420,7 +1434,7 @@
     // 3. LIVE GITHUB API SYNC (15-min localStorage cache, non-blocking)
     // =========================================================================
     async function syncGitHubRepos(force = false) {
-      const CACHE_KEY = "hhh_gh_sync_v5";
+      const CACHE_KEY = "hhh_gh_sync_v6";
       const TTL = 15 * 60 * 1000;
       const statusEl = document.getElementById("ghSyncStatus");
       const statsEl = document.getElementById("ghProfileStats");
@@ -1873,7 +1887,7 @@
    /   ,,   \\       Edu:      ${currentLang === "vi" ? "ĐH Sư phạm & CNTT tại Pháp (Xuất sắc)" : "Pedagogical Univ & IT in France (Distinction)"}
   /   |  |  -\\      OS:       Arch Linux · Termux · Win · macOS · iOS
  /_-''    ''-_\\     Main:     Rust (60%) · C++ &amp; C# (30%)
-                    Own (5):  nghiensmp-plugins · minecraft-smp-guide-vn · sunbird-wallpaper · Install_minecraft_server · Termux Tools
+                    Own (6):  ani-rs · nghiensmp-plugins · minecraft-smp-guide-vn · sunbird-wallpaper · Install_minecraft_server · Termux Tools
                     Help (2): AnimeVietSub_TUI · wiki_CPK
                     Gmail:    ${CONFIG.gmail}</pre>`,
 
